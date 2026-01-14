@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Theo Dõi Điều Trị</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Comic Sans MS', 'Cursive', sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .treatment-card {
+            background: #fff;
+            width: 500px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: relative;
+            border: 1px solid #eef0f2;
+        }
+
+        
+        .status-badge {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            background-color: #ffeccf;
+            color: #d68c00;
+            padding: 6px 15px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .info-group {
+            margin-bottom: 10px;
+            font-size: 18px;
+            color: #666;
+        }
+
+        .info-group b {
+            color: #333;
+        }
+
+    
+        .icon-spacing {
+            margin: 0 5px;
+            color: #444;
+        }
+
+        .progress-title {
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            display: block;
+            color: #000;
+        }
+
+        .progress-container {
+            width: 100%;
+            background-color: #f0f0f0;
+            border-radius: 10px;
+            height: 12px;
+            margin-bottom: 15px;
+        }
+
+        .progress-bar {
+            width: 70%; 
+            background-color: #00ff00; 
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .date-info {
+            color: #888;
+            font-size: 16px;
+            margin-top: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="treatment-card">
+        <div class="status-badge">Đang điều trị</div>
+
+        <div class="title">Niềng răng chỉnh nha</div>
+
+        <div class="info-group">
+            Bác sĩ <i class="fa-solid fa-user-doctor icon-spacing"></i> : <b>BS. Nguyễn Minh Tâm</b>
+        </div>
+        <div class="info-group">
+            Chi phí <i class="fa-solid fa-calculator icon-spacing"></i> : <b>25.000.000 đ</b>
+        </div>
+
+        <span class="progress-title">Tiến trình điều trị</span>
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="date-info">Bắt đầu: 10/03/2025</div>
+        <div class="date-info">Dự kiến hoàn thành: 10/03/2026</div>
+    </div>
+
+</body>
+</html>
